@@ -33,7 +33,13 @@ felsorolasMegjelenit(lista, szuloElem);
     
 export function prioritas(hatarido, maiDatum, kesz) {
     const h = new Date(hatarido);
-    
+    const m = new Date(maiDatum);
+    let kulonbseg = h - m;
+    if(kesz === true){
+        console.log("kész")
+    }else if(kulonbseg === ){
+
+    }
 }
 
 
