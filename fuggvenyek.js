@@ -1,12 +1,39 @@
 import { TODOLISTA } from "./adat.js";
 import { felsorolasMegjelenit } from "./todoMegjelenites.js";
 
-export function rendezes(lista) {
+export function rendezesEsemenykezelok(lista, szuloElem) {
   let keszElem = document.getElementById("kesz");
+
   keszElem.addEventListener("click", function () {
-    lista.sort(function (a, b) {
-      return a.kesz > b.kesz ? -1 : +1;
+    console.log(this.id);
+    const szures = lista.filter(function (a) {
+      return a.kesz === true;
     });
-    felsorolasMegjelenit(lista);
+    felsorolasMegjelenit(szures, szuloElem);
   });
 }
+export function rendezesEsemenykezelokHamis(lista, szuloElem) {
+  let nincs_keszElem = document.getElementById("nincs_kesz");
+
+  nincs_keszElem.addEventListener("click", function () {
+    console.log(this.id);
+    const szures = lista.filter(function (a) {
+      return a.kesz === false;
+    });
+    felsorolasMegjelenit(szures, szuloElem);
+  });
+}
+export function rendezesEsemenykezelokTeljes(lista, szuloElem) {
+  let teljesElem = document.getElementById("teljes");
+  teljesElem.addEventListener("click", function () {
+    console.log(this.id);
+felsorolasMegjelenit(lista, szuloElem);
+    });
+}
+    
+export function prioritas(hatarido, maiDatum, kesz) {
+    const h = new Date(hatarido);
+    
+}
+
+

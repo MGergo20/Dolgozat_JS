@@ -9,8 +9,10 @@ export function megjelenit(adat = {feladat, hatarido, kesz}, felsorolasElem ) {
         </li>
   `;
 }
-export function felsorolasMegjelenit(TODOLISTA, felsorolasElem) {
+export function felsorolasMegjelenit(TODOLISTA, felsorolasElem){
+    felsorolasElem.innerHTML = "";
     for (let i = 0; i < TODOLISTA.length; i++) {
-        megjelenit(TODOLISTA[i],felsorolasElem)
+        megjelenit(TODOLISTA[i],felsorolasElem);
     }
+    
 }
