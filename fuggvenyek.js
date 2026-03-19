@@ -35,10 +35,18 @@ export function prioritas(hatarido, maiDatum, kesz) {
     const h = new Date(hatarido);
     const m = new Date(maiDatum);
     let kulonbseg = h - m;
-    if(kesz === true){
+    if(kulonbseg === 0){
         console.log("kész")
-    }else if(kulonbseg === ){
-
+        return false
+    }else if(kulonbseg < 3600){
+        console.log("sürgős")
+        return true
+    }else if(kulonbseg < 1000){
+        console.log("közepes")
+        return true
+    }else{
+        console.log("ráér")
+        return true
     }
 }
 

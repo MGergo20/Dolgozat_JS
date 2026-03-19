@@ -1,0 +1,12 @@
+body{
+    display: flex;
+    justify-content: center;
+    background-color: wheat;
+}
+#felsorolas{
+    border: 1px solid grey;
+    padding: 30px;
+}
+header{
+    color: whitesmoke;
+}
